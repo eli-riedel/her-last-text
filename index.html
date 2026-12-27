@@ -1,4 +1,90 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Home | Her Last Text</title><style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0b0709;color:#ece8ea;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}main{max-width:660px;margin:0 auto;padding:56px 22px 80px}h1{font-size:34px;letter-spacing:-.02em;line-height:1.15;margin:0 0 6px}h2{font-size:20px;margin:34px 0 6px}p,li{color:#c9c2c6}a{color:#ff5964}small{color:#8f868b}nav{margin-bottom:44px;display:flex;gap:18px;flex-wrap:wrap}nav a{text-decoration:none;font-size:15px}ul{padding-left:20px}</style></head><body><main><nav><a href="index.html">Her Last Text</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav>
-<h1>Her Last Text</h1><p>All you have is her phone. Read the messages, check the photos, follow where everyone went, and work out who did it.</p><p>A mystery game for iPhone. Every person, place, app and event in it is made up.</p>
-</main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0c">
+  <meta name="description" content="Follow a trail of messages, photos and voicemails in five fictional mysteries. Play the first ten leads of Her Last Match free on iPhone.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Unanswered — Phone Detective for iPhone</title>
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <link rel="preload" as="font" type="font/woff2" href="assets/anton.woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap">
+  <a class="brand" href="./" aria-label="Unanswered home"><img width="40" height="40" src="assets/icon.webp" alt="">Unanswered</a>
+  <nav aria-label="Main">
+    <a href="#cases">Cases</a>
+    <a href="#play" class="play-link">How to play</a>
+    <a href="support.html" >Support<span aria-hidden="true"> ↗</span></a>
+  </nav>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="title">
+  <div class="scenery"></div>
+  <div class="wrap scene">
+    <div class="intro">
+      <p class="eyebrow status">Coming soon to iPhone</p>
+      <h1 id="title">Her phone<br>is <em>still on.</em></h1>
+      <p class="pitch">Dani texted her best friend that she got home safe. By morning, she was dead. Someone in her phone knows what happened.</p>
+      <div class="actions"><button type="button" class="cta" data-preview="0"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 3a1 1 0 0 1 1.5-.85l12 7a1 1 0 0 1 0 1.7l-12 7A1 1 0 0 1 4 17Z"/></svg>Preview the game</button><a href="#cases">See the cases <span aria-hidden="true">↓</span></a></div>
+    </div>
+    <button class="device" type="button" data-preview="1" aria-label="Look through Dani’s phone">
+      <img src="assets/lock.webp" alt="Dani’s lock screen with unanswered messages from her mom and Theo." fetchpriority="high" width="740" height="1609">
+    </button>
+  </div>
+</section>
+<section class="wrap lineup" id="cases" aria-labelledby="cases-title">
+  <p class="eyebrow mark">The case files</p>
+  <h2 id="cases-title">Five phones. Five mysteries.</h2>
+  <ol class="covers">
+    <li><img loading="lazy" alt="" width="540" height="960" src="assets/dani.webp"><div><small>Case 01</small><h3>Her Last Match</h3><p>Someone was in her room at night. Nobody believed her.</p></div></li>
+    <li><img loading="lazy" alt="" width="540" height="960" src="assets/sitter.webp"><div><small>Case 02</small><h3>The House Sitter</h3><p>Ten nights in a stranger's house. She wasn't alone.</p></div></li>
+    <li><img loading="lazy" alt="" width="540" height="960" src="assets/rush.webp"><div><small>Case 03</small><h3>Rush Week</h3><p>Forty people at the table. One of them knew.</p></div></li>
+    <li><img loading="lazy" alt="" width="540" height="960" src="assets/bride.webp"><div><small>Case 04</small><h3>Something Borrowed</h3><p>The bride went up to fix her veil. She never came down.</p></div></li>
+    <li><img loading="lazy" alt="" width="540" height="960" src="assets/nurse.webp"><div><small>Case 05</small><h3>Night Shift</h3><p>She kept a list of the patients who shouldn't have died.</p></div></li>
+  </ol>
+  <p class="offer">The first 10 leads of <strong>Her Last Match</strong> are free. <a href="terms.html#plans">A weekly or yearly subscription</a> unlocks all five cases.</p>
+</section>
+<section class="walk" id="play" aria-labelledby="play-title">
+  <div class="wrap guide">
+    <div class="steps">
+      <p class="eyebrow mark">How to play</p>
+      <h2 id="play-title">Find the lie.</h2>
+      <p>Twenty leads stand between you and an accusation. Choose Easy, Medium or Hard for each case.</p>
+      <ol>
+        <li><button aria-pressed="true" data-step="0"><span>01</span>Trace her last hours.</button><p>Read the chats. Play the voicemails. Check the receipt for the ride home.</p></li>
+        <li><button aria-pressed="false" data-step="1"><span>02</span>Look closer.</button><p>A timestamp or a face at the edge of a photo can undo an alibi.</p></li>
+        <li><button aria-pressed="false" data-step="2"><span>03</span>Prove it.</button><p>Press and hold a clue to send it as evidence. Then name the killer and explain why.</p></li>
+      </ol>
+    </div>
+    <button class="sample" type="button" aria-label="Enlarge the selected game screenshot" data-preview="3"><img loading="lazy" width="740" height="1609" src="assets/chat.webp" alt="A text conversation with Theo in the game."></button>
+  </div>
+</section>
+<section class="wrap closing">
+  <h2>Play offline.</h2>
+  <p>No ads. No account. Just your iPhone and a pair of headphones if you want them.</p>
+  <p class="fine">A fictional crime game for iPhone with iOS 17 or later. Contains threats, sudden scares and flashing effects. Turn off jump scares or glitch effects in Settings. Images, voices and video include AI-generated material.</p>
+</section>
+<dialog id="preview" aria-label="Game preview">
+  <div class="player">
+    <button type="button" class="close" aria-label="Close preview">×</button>
+    <div class="screen">
+      <video preload="none" controls playsinline muted aria-label="In the opening scene a phone lights up in fallen leaves as a boot approaches." src="assets/opening.mp4"></video>
+      <img hidden alt="">
+    </div>
+    <div class="controls"><button type="button" aria-label="Previous preview">←</button><p aria-live="polite"></p><button type="button" aria-label="Next preview">→</button></div>
+  </div>
+</dialog>
+</main>
+<footer class="wrap">
+  <a class="brand" href="./"><img width="32" height="32" src="assets/icon.webp" alt="">Unanswered</a>
+  <nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms of Use</a></nav>
+  <small>© 2026 Unanswered</small>
+</footer>
+</body>
+</html>
