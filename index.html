@@ -3,13 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#070708">
-  <meta name="description" content="Investigate five murder mysteries on iPhone. Read the messages, follow the evidence and uncover the killer. Play the first 10 leads free.">
+  <meta name="theme-color" content="#0b0807">
+  <meta name="description" content="A detective game on iPhone and iPad. You have her phone. Read the messages, find what doesn’t fit and prove who killed her. Play the first 10 leads free.">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Unanswered — Phone Detective for iPhone</title>
+  <meta name="apple-itunes-app" content="app-id=6851914488">
+  <meta property="og:title" content="Unanswered: Phone Detective">
+  <meta property="og:description" content="You have her phone. Find out who killed her.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://unanswered.app/">
+  <meta property="og:image" content="https://unanswered.app/assets/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Unanswered: Phone Detective for iPhone and iPad</title>
+  <link rel="canonical" href="https://unanswered.app/">
   <link rel="icon" type="image/png" href="assets/icon.png">
   <link rel="apple-touch-icon" href="assets/icon.png">
-  <link rel="preload" as="font" type="font/woff2" href="assets/serif.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/gloock.woff2" crossorigin>
   <link rel="stylesheet" href="site.css">
 </head>
 <body class="home">
@@ -22,47 +30,67 @@
   </nav>
 </header>
 <main id="main">
-  <section class="opening" aria-labelledby="headline">
-    <img class="still" src="assets/call.webp" width="1774" height="887" fetchpriority="high" alt="A rain-soaked phone lights up with a call from an unknown number.">
-    <div class="wrap hero">
-      <h1 id="headline">Her last text.<br><em>Your first clue.</em></h1>
-      <p class="story">Dani texted that she made it home safe. By morning, she was dead. Search her phone and find out who killed her.</p>
+  <section class="wrap hero" aria-labelledby="headline">
+    <div class="say">
+      <h1 id="headline">You have<br>her phone.</h1>
+      <p class="story">Dani texted that she made it home. By morning she was dead. Read everything, find what doesn’t fit, and prove who did it.</p>
       <a class="store" href="https://apps.apple.com/app/id6851914488">View on the App Store <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      <p class="free">The first 10 leads are free. For iPhone and iPad.</p>
+    </div>
+    <div class="scene">
+      <img class="receipt" src="assets/receipt.webp" alt="A bar receipt. Paid with Sam’s card at 11:58 PM." width="480" height="720">
+      <span class="photo left"><img class="pic" src="assets/q-dani.webp" alt="" width="620" height="620"><img class="frame" src="assets/frame.webp" alt="" width="560" height="698"><i>Dani</i></span>
+      <span class="phone"><img src="assets/shot-home.webp" width="603" height="1311" alt="Dani’s home screen, with unread messages and mail." fetchpriority="high"></span>
+      <img class="print" src="assets/thumb.webp" alt="A fingerprint card, right thumb." width="424" height="576">
+      <svg class="cord " viewBox="0 0 700 760" preserveAspectRatio="none" aria-hidden="true"><path class="sh" d="M-60 40 Q120 96 262 62 M262 62 Q420 130 566 128 M566 128 Q640 90 760 20 M566 128 Q528 350 560 560 M560 560 Q640 560 760 470"/><path class="lo" d="M-60 40 Q120 96 262 62 M262 62 Q420 130 566 128 M566 128 Q640 90 760 20 M566 128 Q528 350 560 560 M560 560 Q640 560 760 470"/><path class="hi" d="M-60 40 Q120 96 262 62 M262 62 Q420 130 566 128 M566 128 Q640 90 760 20 M566 128 Q528 350 560 560 M560 560 Q640 560 760 470"/><path class="tw" d="M-60 40 Q120 96 262 62 M262 62 Q420 130 566 128 M566 128 Q640 90 760 20 M566 128 Q528 350 560 560 M560 560 Q640 560 760 470"/></svg>
+      <img class="pin p1" src="assets/pin.webp" alt="" width="48" height="48"><img class="pin p2" src="assets/pin.webp" alt="" width="48" height="48"><img class="pin p3" src="assets/pin.webp" alt="" width="48" height="48">
     </div>
   </section>
-  <section class="wrap collection" id="cases" aria-labelledby="cases-heading">
-    <h2 id="cases-heading">The cases</h2>
+  <section class="wrap steps" aria-label="How it works">
+    <div><span><span class="phone"><img src="assets/shot-chat.webp" width="603" height="1311" alt="A chat on Dani’s phone." loading="lazy"></span></span><h2>Go through all of it.</h2><p>Texts, voicemails, photos, searches, where she was and who she paid. Everything on the phone works.</p></div>
+    <div><span><span class="phone"><img src="assets/shot-lead.webp" width="603" height="1311" alt="A lead from Mia, Dani’s best friend, with a box for the answer." loading="lazy"></span></span><h2>Follow the leads.</h2><p>Her best friend writes to you. Each answer is somewhere on the phone, and some of it was deleted.</p></div>
+    <div><span><span class="phone"><img src="assets/shot-proof.webp" width="603" height="1311" alt="Five suspects. Who killed Elise?" loading="lazy"></span></span><h2>Prove it.</h2><p>Send what doesn’t fit. At the end you name one person, and you need the evidence to back it up.</p></div>
+  </section>
+  <section class="wrap cases" id="cases" aria-labelledby="cases-heading">
+    <h2 id="cases-heading">Five phones.<br>Five people who can’t answer.</h2>
+    <div class="line"><svg class="cord " viewBox="0 0 1000 160" preserveAspectRatio="none" aria-hidden="true"><path class="sh" d="M-40 60 Q500 150 1040 40"/><path class="lo" d="M-40 60 Q500 150 1040 40"/><path class="hi" d="M-40 60 Q500 150 1040 40"/><path class="tw" d="M-40 60 Q500 150 1040 40"/></svg>
     <ol>
       <li>
-        <img src="assets/dani.webp" alt="" width="540" height="960">
-        <p class="number">Case 01</p>
+        <img class="pin" src="assets/pin.webp" alt="" width="48" height="48">
+        <span class="photo "><img class="pic" src="assets/q-dani.webp" alt="" width="620" height="620"><img class="frame" src="assets/frame.webp" alt="" width="560" height="698"><i>Dani</i></span>
         <h3>Her Last Match</h3>
+        <p>Someone was in her room at night. Nobody believed her.</p>
       </li>
       <li>
-        <img src="assets/sitter.webp" alt="" width="540" height="960">
-        <p class="number">Case 02</p>
+        <img class="pin" src="assets/pin.webp" alt="" width="48" height="48">
+        <span class="photo "><img class="pic" src="assets/q-sitter.webp" alt="" width="620" height="620"><img class="frame" src="assets/frame.webp" alt="" width="560" height="698"><i>Wren</i></span>
         <h3>The House Sitter</h3>
+        <p>Ten nights in a stranger’s house. She wasn’t alone.</p>
       </li>
       <li>
-        <img src="assets/rush.webp" alt="" width="540" height="960">
-        <p class="number">Case 03</p>
+        <img class="pin" src="assets/pin.webp" alt="" width="48" height="48">
+        <span class="photo "><img class="pic" src="assets/q-rush.webp" alt="" width="620" height="620"><img class="frame" src="assets/frame.webp" alt="" width="560" height="698"><i>Maddie</i></span>
         <h3>Rush Week</h3>
+        <p>Forty people at the table. One of them knew.</p>
       </li>
       <li>
-        <img src="assets/bride.webp" alt="" width="540" height="960">
-        <p class="number">Case 04</p>
+        <img class="pin" src="assets/pin.webp" alt="" width="48" height="48">
+        <span class="photo "><img class="pic" src="assets/q-bride.webp" alt="" width="620" height="620"><img class="frame" src="assets/frame.webp" alt="" width="560" height="698"><i>Elise</i></span>
         <h3>Something Borrowed</h3>
+        <p>The bride went up to fix her veil. She never came down.</p>
       </li>
       <li>
-        <img src="assets/nurse.webp" alt="" width="540" height="960">
-        <p class="number">Case 05</p>
+        <img class="pin" src="assets/pin.webp" alt="" width="48" height="48">
+        <span class="photo "><img class="pic" src="assets/q-nurse.webp" alt="" width="620" height="620"><img class="frame" src="assets/frame.webp" alt="" width="560" height="698"><i>Irene</i></span>
         <h3>Night Shift</h3>
+        <p>She kept a list of the patients who shouldn’t have died.</p>
       </li>
-    </ol>
-    <div class="access">
-      <p>Play the first 10 leads of <i>Her Last Match</i> free. <br>A weekly or yearly subscription unlocks all five cases.</p>
-      <a class="store" href="https://apps.apple.com/app/id6851914488">View on the App Store <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
-    </div>
+    </ol></div>
+  </section>
+  <section class="wrap last">
+    <div class="paper"><span class="photo" aria-hidden="true"><img class="pic" src="assets/q-dani.webp" alt="" width="620" height="620"><img class="frame" src="assets/frame.webp" alt="" width="560" height="698"><i>Dani</i></span><h2>Start with Dani.</h2>
+      <p>Play the first 10 leads of Her Last Match free. A weekly or yearly subscription unlocks every case. Best at night, with sound on.</p>
+      <a class="store" href="https://apps.apple.com/app/id6851914488">View on the App Store <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
   </section>
 </main>
 <footer class="wrap">
